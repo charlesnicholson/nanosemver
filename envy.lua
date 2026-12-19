@@ -6,11 +6,12 @@
 -- build` does not.
 
 -- @envy schema "1"
--- @envy version "0.4.12"
--- @envy sha256sums "89c88b2aa2c175d60e949e32b8f9986289e0659876eb5017670fc46469fd7ec9"
+-- @envy version "0.9.1"
+-- @envy sha256sums "1d02da4d793c1e0da1acd19dff75123d6ae107f8b7872f0e2453d72dee0eca27"
 -- @envy bin "bin"
 -- @envy cache-local "build/envy-cache"
 -- @envy deploy "true"
+-- @envy platforms "all"
 -- @envy root "true"
 
 BUNDLES = {
